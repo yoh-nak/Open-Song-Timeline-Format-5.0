@@ -1,5 +1,24 @@
 # Open Song Timeline Format (OSTF) 5.0.0
 
+> [!IMPORTANT]
+> **The current OSTF specification and SDK documentation have moved.**
+>
+> The [official Open Song Timeline Format repository](https://github.com/yoh-nak/Open-Song-Timeline-Format) is the permanent home for OSTF 6.0 and later. The OSTF TEXT and OSTF PROJECT specifications, schemas, SDKs, developer documentation, and examples will continue to be maintained together there. Future specification and SDK releases will also be published in that repository.
+>
+> - [Find the current OSTF specification](https://github.com/yoh-nak/Open-Song-Timeline-Format#specification-and-demo-songs)
+> - [Explore the OSTF SDK and developer documentation](https://github.com/yoh-nak/Open-Song-Timeline-Format#specification-and-developer-resources)
+> - [Browse official specification and SDK releases](https://github.com/yoh-nak/Open-Song-Timeline-Format/releases)
+>
+> This page remains available as a historical reference for **OSTF 5.0.0**, including the introduction of the `.ostfp` project container, the bilingual documentation, and the original release examples.
+
+## ☕ Support OSTF on Buy Me a Coffee
+
+**[Buy me a coffee to support OSTF development](https://buymeacoffee.com/yohsukenak)**
+
+If OSTF helps you share editable scores, exchange projects with their audio assets, or build tools for music production, consider supporting its independent development. Your contribution helps fund ongoing work on the open specification, SDKs, illustrated guides, and runnable examples.
+
+## About OSTF 5.0.0
+
 **Version: 5.0.0 — Official written specification release**  
 **Two file forms:** `.ostf` (OSTF TEXT, UTF-8 JSON) and `.ostfp` (OSTF PROJECT, ZIP container)  
 **Release date:** 2026-11-22
